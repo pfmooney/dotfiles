@@ -6,7 +6,7 @@ email = "pmooney@pfmooney.com"
 auto-track = "none()"
 
 [ui]
-pager = "less -d -r -F --redraw-on-quit"
+pager = "less -d -R -F --redraw-on-quit"
 diff-editor = ["nvim", "-c", "DiffEditor $left $right $output"]
 conflict-marker-style = "git"
 default-command = "log"
