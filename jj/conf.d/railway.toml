@@ -1,0 +1,12 @@
+--when.repositories = ["~/mono"]
+
+[user]
+email = "patrick@railway.com"
+
+[signing]
+behavior = "drop"
+backend = "ssh"
+key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJXp3usKO6gqOsHMUn6kRpYoAkhFZpzxDv1a2o+TLk2m"
+
+[revsets]
+git-sign-on-push = "~signed() & mine()"

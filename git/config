@@ -35,7 +35,7 @@
 	cid = !sh -c 'echo "Change-Id: I$(git show --format=fuller | git hash-object --stdin)"'
 	root = rev-parse --show-toplevel
 
-[includeIf "hasconfig:remote.*.url:git@github.com:matx-*/**"]
-	path = config.matx
-[includeIf "gitdir:/Volumes/gitsrc/matx/"]
-	path = config.matx
+[includeIf "hasconfig:remote.*.url:git@github.com:railwayapp/**"]
+	path = config.railway
+[includeIf "gitdir:~/mono/"]
+	path = config.railway

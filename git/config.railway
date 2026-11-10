@@ -1,0 +1,9 @@
+[user]
+	email = patrick@railway.com
+	signingKey = "key::ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJXp3usKO6gqOsHMUn6kRpYoAkhFZpzxDv1a2o+TLk2m"
+[gpg]
+	format = ssh
+[commit]
+	gpgSign = true
+[tag]
+	gpgSign = true
