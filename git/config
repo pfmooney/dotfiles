@@ -4,6 +4,10 @@
 [init]
 	defaultBranch = master
 
+[core]
+	# Keep hooks disabled by default
+	hooksPath = /dev/null
+
 [color]
 	ui = auto
 
