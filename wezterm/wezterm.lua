@@ -78,6 +78,7 @@ if wezterm.target_triple == 'aarch64-apple-darwin' then
   local macos_keys = {
     { key = 'UpArrow', mods = 'SHIFT|CTRL|CMD', action = act.IncreaseFontSize },
     { key = 'DownArrow', mods = 'SHIFT|CTRL|CMD', action = act.DecreaseFontSize },
+    { key = 'Equal', mods = 'SHIFT|CTRL|CMD', action = act.ResetFontSize },
     { key = 'q', mods = 'CMD', action = act.QuitApplication },
     { key = 'v', mods = 'CMD', action = act.PasteFrom 'Clipboard' },
     { key = 'c', mods = 'CMD', action = act.CopyTo 'Clipboard' },
@@ -89,6 +90,7 @@ if wezterm.target_triple == 'aarch64-apple-darwin' then
     table.insert(config.keys, val)
   end
   config.native_macos_fullscreen_mode = true
+  config.font_size = 11
 end
 
 -- Local overrides take precedence
