@@ -1,0 +1,7 @@
+# OrbStack managed
+docker.fish
+kubectl.fish
+orbctl.fish
+
+# Raildev generated
+raildev.fish
